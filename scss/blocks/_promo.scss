@@ -1,0 +1,104 @@
+.promo {
+
+}
+
+.promo__wrapper {
+    $gradient: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.7) 100%);
+
+    padding: 30px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+
+    border-radius: 40px;
+    background-color: #000000;
+    background-image: $gradient, url("./../img/promo/promo-bg.jpg");
+
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    color: #FFFFFF;
+    text-align: center;
+
+    @include mediaBG {
+        background-image: $gradient, url("./../img/promo/promo-bg@2x.jpg");
+    }
+    
+    @include tablet {
+        height: 434px;
+
+        background-image: $gradient, url("./../img/promo/promo-bg-tablet.jpg");
+
+        @include mediaBG {
+            background-image: $gradient, url("./../img/promo/promo-bg-tablet@2x.jpg");
+        }
+    }
+
+    @include mobile {
+        height: 370px;
+        border-radius: 20px;
+
+        background-image: $gradient, url("./../img/promo/promo-bg-mobile.jpg");
+
+        @include mediaBG {
+            background-image: $gradient, url("./../img/promo/promo-bg-mobile@2x.jpg");
+        }
+    }
+}
+
+.promo__content {
+    max-width: 678px;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 40px;
+
+    @include tablet {
+        row-gap: 30px;
+    }
+
+    @include mobile {
+        max-width: 330px;
+
+        row-gap: 20px;
+    }
+}
+
+.promo__title {
+    font-size: 72px;
+    font-weight: 800;
+    line-height: 1;
+
+    @include tablet {
+        font-size: 52px;
+    }
+
+    @include mobile {
+        font-size: 32px;
+    }
+}
+
+.promo__text {
+    font-size: 18px;
+    font-weight: 300;
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5em;
+
+    @include tablet {
+        font-size: 16px;
+    }
+}
+
+.promo__btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 20px;
+}

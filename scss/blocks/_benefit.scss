@@ -1,0 +1,43 @@
+.benefit {
+    display: flex;
+    align-items: flex-start;
+    column-gap: 30px;
+
+    @include tablet {
+        column-gap: 20px;
+    }
+
+    @include mobile {
+        column-gap: 15px;
+    }
+}
+
+.benefit__img {
+    flex-shrink: 0;
+
+    @include tablet {
+        width: 42px;
+    }
+}
+
+.benefit__desc {
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+}
+
+.benefit__title {
+    font-size: 24px;
+    font-weight: 800;
+    line-height: 1;
+
+    @include tablet {
+        font-size: 18px;
+    }
+}
+
+.benefit__text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #2F2F2F;
+}

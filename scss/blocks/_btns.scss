@@ -1,0 +1,106 @@
+.btn-dark, a.btn-dark {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 80px;
+    background-color: #000000;
+    font-size: 16px;
+    font-weight: 700;
+    color: #FFFFFF;
+    text-align: center;
+
+    transition: background-color 0.2s ease-in;
+
+    &:hover {
+        background-color: #333333;
+    }
+
+    &--wide {
+        width: 100%;
+    }
+}
+
+.btn-green, a.btn-green {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 80px;
+    background-color: #00AE6C;
+
+    font-weight: 700;
+    color: #FFFFFF;
+
+    transition: background-color 0.2s ease-in;
+
+    &:hover {
+        background-color: #00D785;
+    }
+}
+
+.btn-outline, a.btn-outline {
+    display: inline-block;
+    padding: 9px 20px;
+    border-radius: 80px;
+    border: 1px solid #FFFFFF;
+
+    font-weight: 700;
+    color: #FFFFFF;
+
+    transition: background-color 0.2s ease-in, color 0.2s ease-in;
+
+    &:hover {
+        color: #000000;
+        background-color: #FFFFFF;
+    }
+}
+
+.btn-price, a.btn-price {
+    display: inline-block;
+    padding: 9px 20px;
+    border-radius: 80px;
+    border: 1px solid #000000;
+
+    font-weight: 700;
+    color: #000000;
+
+    transition: background-color 0.2s ease-in, color 0.2s ease-in;
+
+    &:hover {
+        color: #FFFFFF;
+        background-color: #000000;
+    }
+}
+
+.btn-tg, a.btn-tg {
+    display: inline-flex;
+    column-gap: 10px;
+
+    padding: 10px 20px;
+    border-radius: 80px;
+    background-color: #039BE5;
+
+    font-weight: 700;
+    color: #FFFFFF;
+
+    transition: background-color 0.2s ease-in;
+
+    &:hover {
+        background-color: #19B2FF;
+    }
+}
+
+.btn-whatsapp, a.btn-whatsapp {
+    display: inline-flex;
+    column-gap: 10px;
+
+    padding: 10px 20px;
+    border-radius: 80px;
+    background-color: #00AE6C;
+
+    font-weight: 700;
+    color: #FFFFFF;
+
+    transition: background-color 0.2s ease-in;
+
+    &:hover {
+        background-color: #00C97C;
+    }
+}

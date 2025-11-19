@@ -1,0 +1,23 @@
+.nav {
+    font-size: 14px;
+}
+.nav__list {
+    display: flex;
+    align-items: center;
+    column-gap: 40px;
+
+    @include tablet {
+        column-gap: 20px;
+    }
+}
+.nav__item {
+
+}
+.nav__link {
+    color: #000000;
+    transition: color 0.2s ease-in;
+
+    &:hover {
+        color: #00AE6C;
+    }
+}

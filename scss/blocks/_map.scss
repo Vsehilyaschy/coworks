@@ -1,0 +1,45 @@
+.map {
+    @include scrollTopMargin;
+}
+
+.map__title {
+    margin-bottom: 20px;
+
+    @include mobile {
+        margin-bottom: 10px;
+    }
+}
+
+.map__desc {
+    margin-bottom: 20px;
+
+    display: flex;
+    flex-direction: column;
+    row-gap: 0.5em;
+
+    line-height: 1.5;
+
+    @include mobile {
+        margin-bottom: 10px;
+
+        font-size: 14px;
+    }
+}
+
+.map__img {
+    border-radius: 40px;
+
+    @include mobile {
+        border-radius: 20px;
+    }
+}
+
+.map__iframe {
+    width: 100%;
+    
+    border-radius: 40px;
+
+    @include mobile {
+        border-radius: 20px;
+    }
+}

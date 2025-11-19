@@ -1,0 +1,40 @@
+.container {
+    width: 1200px;
+    padding: 0 15px;
+    margin: 0 auto;
+
+    // @media (max-width: 1220px) {
+    //     width: 768px;
+    // }
+
+    @include tablet {
+        width: 768px;
+    }
+
+    // @media (max-width: 788px) {
+    //     width: 360px;
+    // }
+
+    @include mobile {
+        width: 360px;
+    }
+
+    &--large {
+        max-width: 1510px;
+        width: 100%;
+
+        @include tablet {
+            width: 100%;
+        }
+    }
+
+    &--mobile-fluid {
+        @include mobile {
+            width: auto;
+        }
+    }
+
+    &--mobile-no-padding {
+        padding: 0;
+    }
+}
